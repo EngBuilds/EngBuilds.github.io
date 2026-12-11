@@ -379,3 +379,149 @@ code {
   gap: 12px;
   flex-wrap: wrap;
 }
+
+
+/* Work Samples & Interactive Tools */
+.samples-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+.sample-card {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 16px;
+  background: #fbfcfd;
+  transition: opacity 0.15s;
+}
+
+.sample-card.is-dimmed {
+  opacity: 0.3;
+}
+
+.sample-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.sample-sub {
+  font-size: 12.5px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.sample-media {
+  margin-top: 12px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--surface);
+}
+
+.sample-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 440px;
+  object-fit: contain;
+  cursor: zoom-in;
+}
+
+.sample-media video {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 440px;
+  background: #0f172a;
+}
+
+.sample-frame {
+  width: 100%;
+  border: 0;
+  display: block;
+  background: var(--surface);
+}
+
+.sample-caption {
+  margin-top: 10px;
+  font-size: 13px;
+  color: var(--ink-body);
+  line-height: 1.5;
+}
+
+.sample-actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* Lightbox */
+.lightbox[hidden] {
+  display: none;
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 41, 66, 0.72);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 100;
+}
+
+.lightbox-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  max-width: 1040px;
+  width: 100%;
+  max-height: 92vh;
+  display: flex;
+  flex-direction: column;
+  padding: 16px 18px;
+}
+
+.lightbox-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+}
+
+.lightbox-close {
+  background: var(--bg);
+  border: 1px solid #cbd5e1;
+  color: var(--ink);
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.lightbox-body {
+  margin-top: 12px;
+  overflow: auto;
+  text-align: center;
+}
+
+.lightbox-body img {
+  max-width: 100%;
+  max-height: 72vh;
+  height: auto;
+}
+
+.lightbox-caption {
+  margin-top: 10px;
+  font-size: 13px;
+  color: var(--muted);
+}

@@ -42,6 +42,11 @@
         </div>
       </section>
 
+      <section class="sheet" id="work-samples" hidden>
+        <h2>Selected work samples &amp; interactive tools</h2>
+        <div class="samples-grid" id="samples-grid"></div>
+      </section>
+
       <section class="sheet" id="experience">
         <h2>Selected engineering &amp; software work</h2>
 
@@ -211,6 +216,20 @@
     </div>
   </footer>
 
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-card">
+      <div class="lightbox-head">
+        <h3 id="lightbox-title"></h3>
+        <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close">Close</button>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="./samples.js"></script>
   <script src="./app.js"></script>
 </body>
 </html>
