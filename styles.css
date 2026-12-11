@@ -31,7 +31,7 @@ body[data-active-lens="interop"] {
   --hl-bg: #e0e7ff;
   --hl-border: #6366f1;
 }
-body[data-active-lens="automation"] {
+body[data-active-lens="fea"] {
   --hl-ink: #0c4a6e;
   --hl-bg: #e0f2fe;
   --hl-border: #0284c7;
@@ -223,7 +223,7 @@ h1 {
 .lens-chip[data-lens="steel"] .lens-dot { background: #2563eb; }
 .lens-chip[data-lens="erection"] .lens-dot { background: #0d9488; }
 .lens-chip[data-lens="interop"] .lens-dot { background: #4f46e5; }
-.lens-chip[data-lens="automation"] .lens-dot { background: #0284c7; }
+.lens-chip[data-lens="fea"] .lens-dot { background: #0284c7; }
 .lens-chip[data-lens="ai"] .lens-dot { background: #7c3aed; }
 .lens-chip[data-lens="field"] .lens-dot { background: #b45309; }
 
@@ -447,6 +447,49 @@ code {
 
 .eng-note-body ul {
   margin-top: 0;
+}
+
+.note-count {
+  font-family: var(--mono);
+  font-size: 11.5px;
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.note-figures {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.note-fig {
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--bg-subtle);
+  transition: border-color 0.16s ease;
+}
+
+.note-fig.has-match {
+  border-color: var(--hl-border);
+}
+
+.note-fig img {
+  display: block;
+  width: 100%;
+  max-height: 210px;
+  object-fit: contain;
+  background: var(--bg);
+  cursor: zoom-in;
+}
+
+.note-fig figcaption {
+  padding: 7px 10px;
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.45;
+  border-top: 1px solid var(--line-soft);
 }
 
 /* Technical Stack Table */

@@ -4,7 +4,61 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Aditya Kaushik, PE — Structural Engineering &amp; AECO Software</title>
-  <meta name="description" content="Aditya Kaushik, PE — Senior Structural Engineer and AECO Software Developer. Heavy steel, multi-stage erection engineering, design automation, and BIM interoperability." />
+  <meta name="description" content="Aditya Kaushik, PE — Senior Structural Engineer and AECO Software Developer. Heavy steel, multi-stage erection engineering, finite element analysis, design automation, and BIM interoperability." />
+  <meta property="og:title" content="Aditya Kaushik, PE — Structural Engineering &amp; AECO Software" />
+  <meta property="og:description" content="Senior Structural Engineer and AECO Software Developer. Heavy steel, multi-stage erection engineering, FEA/concrete/seismic, design automation, and BIM interoperability." />
+  <meta property="og:type" content="profile" />
+  <meta property="og:url" content="https://engbuilds.github.io/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Aditya Kaushik, PE",
+    "jobTitle": "Senior Structural Engineer & AECO Software Developer",
+    "url": "https://engbuilds.github.io/",
+    "email": "mailto:mailadityakaushik@gmail.com",
+    "sameAs": [
+      "https://www.linkedin.com/in/aditya1990kaushik"
+    ],
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Georgia Institute of Technology"
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Birla Institute of Technology and Science, Pilani"
+      }
+    ],
+    "hasCredential": {
+      "@type": "EducationalOccupationalCredential",
+      "name": "US Professional Engineer (PE) — North Carolina, NCEES Portable"
+    },
+    "knowsAbout": [
+      "Structural Steel Design",
+      "AISC 360",
+      "AWS D1.1",
+      "ASCE 7",
+      "ACI 318",
+      "IEBC",
+      "ACI 440.2R",
+      "Multi-Stage Roof Erection Engineering",
+      "Finite Element Analysis",
+      "SAP2000",
+      "ETABS",
+      "GT STRUDL",
+      "ABAQUS",
+      "STAAD.Pro",
+      "Revit API",
+      "Rhino and Grasshopper Interoperability",
+      "C# / .NET",
+      "Python",
+      "Model Context Protocol (MCP) for BIM",
+      "Applied AI and RAG in AECO",
+      "Structural Health Monitoring"
+    ]
+  }
+  </script>
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
@@ -39,20 +93,20 @@
           <button class="lens-chip" type="button" data-lens="steel" aria-pressed="false">
             <span class="lens-dot" aria-hidden="true"></span>Steel &amp; connections
           </button>
+          <button class="lens-chip" type="button" data-lens="fea" aria-pressed="false">
+            <span class="lens-dot" aria-hidden="true"></span>Heavy FEA, concrete &amp; seismic
+          </button>
           <button class="lens-chip" type="button" data-lens="erection" aria-pressed="false">
             <span class="lens-dot" aria-hidden="true"></span>Erection &amp; sequencing
           </button>
           <button class="lens-chip" type="button" data-lens="interop" aria-pressed="false">
             <span class="lens-dot" aria-hidden="true"></span>BIM &amp; FEA interop
           </button>
-          <button class="lens-chip" type="button" data-lens="automation" aria-pressed="false">
-            <span class="lens-dot" aria-hidden="true"></span>C# / .NET &amp; automation
-          </button>
           <button class="lens-chip" type="button" data-lens="ai" aria-pressed="false">
-            <span class="lens-dot" aria-hidden="true"></span>AI &amp; MCP
+            <span class="lens-dot" aria-hidden="true"></span>Software, automation &amp; AI
           </button>
           <button class="lens-chip" type="button" data-lens="field" aria-pressed="false">
-            <span class="lens-dot" aria-hidden="true"></span>Field &amp; CA
+            <span class="lens-dot" aria-hidden="true"></span>Field, retrofit &amp; forensics
           </button>
         </div>
         <div class="lens-meta">
@@ -64,14 +118,14 @@
     </section>
 
     <section class="doc-section" id="work-samples" hidden>
-      <h2>Selected work samples &amp; artifacts</h2>
+      <h2>Interactive tools &amp; artifacts</h2>
       <div class="samples-list" id="samples-grid"></div>
     </section>
 
     <section class="doc-section" id="experience">
       <h2>Engineering &amp; software work</h2>
 
-      <article class="entry">
+      <article class="entry" data-project="wpm-software">
         <div class="entry-head">
           <h3>Enterprise structural software, BIM interop &amp; MCP server</h3>
           <span class="entry-meta">Walter P Moore &middot; Jan 2025 &ndash; Present</span>
@@ -79,7 +133,7 @@
         <p class="entry-role">Senior Associate / Software Developer I (Remote)</p>
         <ul>
           <li>
-            <span class="hl" data-lenses="automation">Full-stack C# / .NET development for enterprise structural design and checking software</span> deployed firmwide across engineering teams.
+            <span class="hl" data-lenses="ai">Full-stack C# / .NET development for enterprise structural design and checking software</span> deployed firmwide across engineering teams.
           </li>
           <li>
             Built and extended <span class="hl" data-lenses="interop">Rhino and Grasshopper parametric interoperability plugins connecting structural analysis platforms (SAP2000, ETABS) with Revit to eliminate manual model translation</span>.
@@ -88,12 +142,12 @@
             Built and shipped an <span class="hl" data-lenses="ai interop">MCP (Model Context Protocol) server enabling natural-language BIM operations</span> alongside <span class="hl" data-lenses="ai">ML/AI pipelines for structural design workflows</span>.
           </li>
           <li>
-            Partnered directly with structural engineers and developers to <span class="hl" data-lenses="automation field">convert field and design workflows into production tools</span>, incorporate feedback, and resolve production issues.
+            Partnered directly with structural engineers and developers to <span class="hl" data-lenses="ai field">convert field and design workflows into production tools</span>, incorporate feedback, and resolve production issues.
           </li>
         </ul>
       </article>
 
-      <article class="entry">
+      <article class="entry" data-project="titans-stadium">
         <div class="entry-head">
           <h3>Titans Stadium &mdash; 190-stage roof erection &amp; structural model QC</h3>
           <span class="entry-meta">Walter P Moore &middot; 2022 &ndash; 2024</span>
@@ -101,27 +155,15 @@
         <p class="entry-role">Associate / Senior Structural Engineer I (Denver, CO)</p>
         <ul>
           <li>
-            Analyzed and designed <span class="hl" data-lenses="steel">long-span roof trusses</span>, owned <span class="hl" data-lenses="erection">overall structural model QC</span>, and led <span class="hl" data-lenses="erection">190-stage roof erection engineering covering supporting columns, compression ring, cable net, ETFE, secondary steel, and scoreboards</span>.
+            <span class="hl" data-lenses="steel fea">Analyzed and designed long-span roof trusses</span>, owned <span class="hl" data-lenses="erection fea">overall structural model QC</span>, and led <span class="hl" data-lenses="erection">190-stage roof erection engineering covering supporting columns, compression ring, cable net, ETFE, secondary steel, and scoreboards</span>.
           </li>
           <li>
-            Built <span class="hl" data-lenses="interop erection automation">digital delivery workflows to maintain geometric and analytical consistency across complex multi-stage erection sequences</span>.
+            Built <span class="hl" data-lenses="interop erection ai">digital delivery workflows to maintain geometric and analytical consistency across complex multi-stage erection sequences</span>.
           </li>
         </ul>
-        <!-- Template for expandable engineering notes (paste real notes here when ready):
-        <details class="eng-note">
-          <summary>Engineering notes: constraints &amp; decisions</summary>
-          <div class="eng-note-body">
-            <ul>
-              <li><strong>Constraint:</strong> ...</li>
-              <li><strong>Decision:</strong> ...</li>
-              <li><strong>Outcome:</strong> ...</li>
-            </ul>
-          </div>
-        </details>
-        -->
       </article>
 
-      <article class="entry">
+      <article class="entry" data-project="broncos-bills">
         <div class="entry-head">
           <h3>Denver Broncos Stadium videoboard expansion &amp; Buffalo Bills Stadium</h3>
           <span class="entry-meta">Walter P Moore &middot; 2022 &ndash; 2024</span>
@@ -132,15 +174,15 @@
             <strong>Denver Broncos Stadium Videoboard Expansion &amp; Renovation:</strong> Executed <span class="hl" data-lenses="steel">complex structural steel connection design (AISC 360, AWS D1.1)</span> for <span class="hl" data-lenses="field">stadium videoboard expansion and retrofit framing</span>.
           </li>
           <li>
-            <strong>Buffalo Bills Stadium:</strong> Executed <span class="hl" data-lenses="steel">diaphragm analysis and structural steel connection design</span> under the <span class="hl" data-lenses="field">SEOR scope</span>.
+            <strong>Buffalo Bills Stadium:</strong> Executed <span class="hl" data-lenses="steel fea">diaphragm analysis and structural steel connection design</span> under the <span class="hl" data-lenses="field">SEOR scope</span>.
           </li>
           <li>
-            <strong>UC Indoor Practice Facility &amp; Churchill Paddocks:</strong> <span class="hl" data-lenses="steel">Structural steel framing</span>, reinforced concrete, <span class="hl" data-lenses="steel">composite floor systems, base plate design</span>, and <span class="hl" data-lenses="interop">cross-platform model interoperability</span>.
+            <strong>UC Indoor Practice Facility &amp; Churchill Paddocks:</strong> <span class="hl" data-lenses="steel">Structural steel framing</span>, <span class="hl" data-lenses="fea">reinforced concrete</span>, <span class="hl" data-lenses="steel">composite floor systems, base plate design</span>, and <span class="hl" data-lenses="interop">cross-platform model interoperability</span>.
           </li>
         </ul>
       </article>
 
-      <article class="entry">
+      <article class="entry" data-project="knoxville-coliseum">
         <div class="entry-head">
           <h3>Knoxville Coliseum &mdash; automated rigging-to-sealed-drawings workflow</h3>
           <span class="entry-meta">Walter P Moore &middot; 2022 &ndash; 2024</span>
@@ -151,12 +193,12 @@
             Performed <span class="hl" data-lenses="erection">structural rigging checks for live events</span> and <span class="hl" data-lenses="field erection">coordinated directly with venue and production clients under tight show schedules</span>.
           </li>
           <li>
-            Engineered <span class="hl" data-lenses="automation">automated analysis-to-documentation workflows compressing client load requirements into signed and sealed engineering drawings in a couple of hours</span>.
+            Engineered <span class="hl" data-lenses="ai">automated analysis-to-documentation workflows compressing client load requirements into signed and sealed engineering drawings in a couple of hours</span>.
           </li>
         </ul>
       </article>
 
-      <article class="entry">
+      <article class="entry" data-project="mcnamara-salvia">
         <div class="entry-head">
           <h3>High-rise lateral systems (10 to 53 stories)</h3>
           <span class="entry-meta">McNamara Salvia &middot; Jul 2021 &ndash; Dec 2021</span>
@@ -164,12 +206,12 @@
         <p class="entry-role">Senior Structural Analyst (New York, NY)</p>
         <ul>
           <li>
-            Performed lateral system analysis and structural design for mixed-use high-rise buildings ranging from 10 to 53 stories.
+            Performed <span class="hl" data-lenses="fea">lateral system analysis and structural design for mixed-use high-rise buildings ranging from 10 to 53 stories</span>.
           </li>
         </ul>
       </article>
 
-      <article class="entry">
+      <article class="entry" data-project="ssoe-industrial">
         <div class="entry-head">
           <h3>Heavy industrial (&gt;10M sq ft) &amp; civic / institutional delivery</h3>
           <span class="entry-meta">SSOE Stevens &amp; Wilkinson &middot; May 2016 &ndash; Jul 2021</span>
@@ -177,13 +219,13 @@
         <p class="entry-role">Structural Engineer III (Atlanta, GA)</p>
         <ul>
           <li>
-            Delivered structural analysis and design across <span class="hl" data-lenses="steel">steel</span>, reinforced and post-tensioned concrete, precast, <span class="hl" data-lenses="steel">composite steel</span>, masonry, wood, and FRP (<span class="hl" data-lenses="steel">AISC 360</span>, ASCE 7, IBC, ACI 318, TMS 402/502, NDS) from <span class="hl" data-lenses="field">Design Development through Construction Documents and Contract Administration (site visits, shop drawing reviews, RFIs)</span>.
+            Delivered structural analysis and design across <span class="hl" data-lenses="steel">steel</span>, <span class="hl" data-lenses="fea">reinforced and post-tensioned concrete, precast</span>, <span class="hl" data-lenses="steel">composite steel</span>, <span class="hl" data-lenses="field">masonry, wood, and FRP</span> (<span class="hl" data-lenses="steel">AISC 360</span>, <span class="hl" data-lenses="fea">ASCE 7, IBC, ACI 318</span>, TMS 402/502, NDS) from <span class="hl" data-lenses="field">Design Development through Construction Documents and Contract Administration (site visits, shop drawing reviews, RFIs)</span>.
           </li>
           <li>
-            <strong>Confidential Heavy Industrial Manufacturing Plant (&gt;10M sq ft):</strong> <span class="hl" data-lenses="steel">Structural steel design for attached office facilities around the manufacturing plant</span> and <span class="hl" data-lenses="field">industrial floor slab control-joint layouts</span>.
+            <strong>Confidential Heavy Industrial Manufacturing Plant (&gt;10M sq ft):</strong> <span class="hl" data-lenses="steel">Structural steel design for attached office facilities around the manufacturing plant</span> and <span class="hl" data-lenses="field fea">industrial floor slab control-joint layouts</span>.
           </li>
           <li>
-            <strong>Civic &amp; Higher-Ed Portfolio:</strong> Georgia Judicial Complex (224,000 GSF), Georgia Southern Center for Engineering &amp; Research (138,000 GSF tall-clearance manufacturing lab), Lawrenceville Performing Arts Center (60,000 GSF), Brown Koppel Student Activity Center (additive manufacturing lab &amp; tornado shelter), and multi-phase K-12 schools.
+            <strong>Civic &amp; Higher-Ed Portfolio:</strong> Georgia Judicial Complex (224,000 GSF), Georgia Southern Center for Engineering &amp; Research (138,000 GSF tall-clearance manufacturing lab), Lawrenceville Performing Arts Center (60,000 GSF), Brown Koppel Student Activity Center (<span class="hl" data-lenses="fea">additive manufacturing lab &amp; tornado shelter</span>), and multi-phase K-12 schools.
           </li>
         </ul>
       </article>
@@ -192,14 +234,14 @@
     <section class="doc-section" id="research">
       <h2>Applied AI leadership &amp; structural research</h2>
 
-      <article class="entry">
+      <article class="entry" data-project="ncsea-ai">
         <div class="entry-head">
           <h3>NCSEA Innovation in Structural Engineering (ISE) AI Grant Team</h3>
           <span class="entry-meta">2024 &ndash; Present</span>
         </div>
         <ul>
           <li>
-            Review AI research papers and engineering tools; present national webinars, conference sessions, and AMAs on practical AI in structural engineering and AECO.
+            <span class="hl" data-lenses="ai">Review AI research papers and engineering tools; present national webinars, conference sessions, and AMAs on practical AI in structural engineering and AECO</span>.
           </li>
           <li>
             Built and presented a <span class="hl" data-lenses="ai">LangChain RAG demonstration for engineering teams</span>; authored <span class="hl" data-lenses="ai">internal evaluation guidelines comparing ML approaches (regression vs. tree-based methods) using structural domain judgment and the <code>permetrics</code> library</span> to assess data adequacy and feature coverage.
@@ -207,14 +249,14 @@
         </ul>
       </article>
 
-      <article class="entry">
+      <article class="entry" data-project="csir-serc">
         <div class="entry-head">
           <h3>Structural Health Monitoring Research &mdash; CSIR-SERC</h3>
           <span class="entry-meta">Chennai, India &middot; Jul 2013 &ndash; Jul 2014</span>
         </div>
         <ul>
           <li>
-            Published <em>&ldquo;Numerical Studies on the Damage Locating Vector Approach for Damage Detection using Static Load Data&rdquo;</em> (BITS-Pilani Merit-Based Research Scholarship).
+            Published <span class="hl" data-lenses="field fea"><em>&ldquo;Numerical Studies on the Damage Locating Vector Approach for Damage Detection using Static Load Data&rdquo;</em></span> (BITS-Pilani Merit-Based Research Scholarship).
           </li>
         </ul>
       </article>
@@ -225,15 +267,15 @@
       <dl class="spec-table">
         <div class="spec-row">
           <dt>Analysis &amp; FEA</dt>
-          <dd><span class="hl" data-lenses="interop">SAP2000, ETABS</span>, RISA, RAM SS, RAM Elements, STAAD.Pro, GT STRUDL, ABAQUS, CSiBridge, MASTAN2, Retain.Pro6, Tekla Tedds, MathCad, MATLAB</dd>
+          <dd><span class="hl" data-lenses="interop fea">SAP2000, ETABS</span>, <span class="hl" data-lenses="fea">RISA, RAM SS, RAM Elements, STAAD.Pro, GT STRUDL, ABAQUS, CSiBridge</span>, MASTAN2, Retain.Pro6, Tekla Tedds, MathCad, MATLAB</dd>
         </div>
         <div class="spec-row">
           <dt>Design codes</dt>
-          <dd>IBC (2015/18/21), ASCE 7 (05/10/16/22), <span class="hl" data-lenses="steel">AISC 360 (10/16/22)</span>, ACI 318 (11/14/19), <span class="hl" data-lenses="steel">AWS D1.1</span>, IEBC (2015/18), ACI 440.2R, TMS 402/502, NDS</dd>
+          <dd>IBC (2015/18/21), <span class="hl" data-lenses="fea">ASCE 7 (05/10/16/22)</span>, <span class="hl" data-lenses="steel">AISC 360 (10/16/22)</span>, <span class="hl" data-lenses="fea">ACI 318 (11/14/19)</span>, <span class="hl" data-lenses="steel">AWS D1.1</span>, <span class="hl" data-lenses="field">IEBC (2015/18), ACI 440.2R</span>, TMS 402/502, NDS</dd>
         </div>
         <div class="spec-row">
           <dt>Materials</dt>
-          <dd><span class="hl" data-lenses="steel">Structural steel &amp; connections</span>, reinforced &amp; post-tensioned concrete, precast, <span class="hl" data-lenses="steel">composite steel</span>, masonry, wood, FRP</dd>
+          <dd><span class="hl" data-lenses="steel">Structural steel &amp; connections</span>, <span class="hl" data-lenses="fea">reinforced &amp; post-tensioned concrete, precast</span>, <span class="hl" data-lenses="steel">composite steel</span>, masonry, wood, <span class="hl" data-lenses="field">FRP</span></dd>
         </div>
         <div class="spec-row">
           <dt>BIM &amp; interop</dt>
@@ -241,7 +283,7 @@
         </div>
         <div class="spec-row">
           <dt>Software &amp; AI</dt>
-          <dd><span class="hl" data-lenses="automation">C#, .NET (full-stack), Python</span>, Pandas, Seaborn, <span class="hl" data-lenses="ai">MCP servers (BIM), LangChain, RAG, ML pipelines, permetrics</span></dd>
+          <dd><span class="hl" data-lenses="ai">C#, .NET (full-stack), Python</span>, Pandas, Seaborn, <span class="hl" data-lenses="ai interop">MCP servers (BIM)</span>, <span class="hl" data-lenses="ai">LangChain, RAG, ML pipelines, permetrics</span></dd>
         </div>
       </dl>
     </section>

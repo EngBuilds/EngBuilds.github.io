@@ -3,12 +3,21 @@
 
   const VALID_LENSES = new Set([
     "steel",
+    "fea",
     "erection",
     "interop",
-    "automation",
     "ai",
     "field"
   ]);
+
+  const LENS_ALIASES = {
+    automation: "ai",
+    concrete: "fea",
+    nuclear: "fea",
+    seismic: "fea",
+    forensics: "field",
+    retrofit: "field"
+  };
 
   const samplesSection = document.getElementById("work-samples");
   const samplesGrid = document.getElementById("samples-grid");
@@ -24,6 +33,16 @@
   const notesToggleAll = document.getElementById("notes-toggle-all");
 
   let activeLens = null;
+
+  function resolveLens(raw) {
+    if (!raw) return null;
+    const key = String(raw).trim().toLowerCase();
+    if (VALID_LENSES.has(key)) return key;
+    if (LENS_ALIASES[key] && VALID_LENSES.has(LENS_ALIASES[key])) {
+      return LENS_ALIASES[key];
+    }
+    return null;
+  }
 
   function openLightbox(sample) {
     if (!lightbox) return;
@@ -55,6 +74,134 @@
     frame.height = String(height || 520);
     frame.loading = "lazy";
     return frame;
+  }
+
+  function renderProjectDetails() {
+    const details = window.PROJECT_DETAILS;
+    if (!details || typeof details !== "object") return;
+
+    Object.keys(details).forEach((projectId) => {
+      const entry = document.querySelector(
+        '.entry[data-project="' + projectId + '"]'
+      );
+      const detail = details[projectId];
+      if (!entry || !detail || typeof detail !== "object") return;
+
+      const notes = Array.isArray(detail.notes) ? detail.notes : [];
+      const figures = Array.isArray(detail.figures) ? detail.figures : [];
+      if (notes.length === 0 && figures.length === 0) return;
+
+      const det = document.createElement("details");
+      det.className = "eng-note";
+
+      const sum = document.createElement("summary");
+      const defaultLabel =
+        notes.length > 0 && figures.length > 0
+          ? "Engineering notes & figures"
+          : figures.length > 0
+            ? "Project figures"
+            : "Engineering notes";
+      sum.textContent = detail.summary || defaultLabel;
+
+      if (figures.length > 0) {
+        const count = document.createElement("span");
+        count.className = "note-count";
+        count.textContent =
+          "\u00b7 " +
+          figures.length +
+          (figures.length === 1 ? " figure" : " figures");
+        sum.appendChild(count);
+      }
+
+      det.appendChild(sum);
+
+      const body = document.createElement("div");
+      body.className = "eng-note-body";
+
+      if (notes.length > 0) {
+        const ul = document.createElement("ul");
+        notes.forEach((pt) => {
+          const li = document.createElement("li");
+          if (pt.label) {
+            const strong = document.createElement("strong");
+            strong.textContent = pt.label + ": ";
+            li.appendChild(strong);
+          }
+          const textVal = pt.text || "";
+          if (Array.isArray(pt.lenses) && pt.lenses.length > 0) {
+            const span = document.createElement("span");
+            span.className = "hl";
+            span.dataset.lenses = pt.lenses.join(" ");
+            span.textContent = textVal;
+            li.appendChild(span);
+          } else {
+            li.appendChild(document.createTextNode(textVal));
+          }
+          ul.appendChild(li);
+        });
+        body.appendChild(ul);
+      }
+
+      if (figures.length > 0) {
+        const figGrid = document.createElement("div");
+        figGrid.className = "note-figures";
+        const entryHeading = entry.querySelector("h3");
+        const projectTitle = entryHeading ? entryHeading.textContent : "";
+
+        figures.forEach((fig) => {
+          if (!fig || !fig.src) return;
+          const figure = document.createElement("figure");
+          figure.className = "note-fig";
+          if (Array.isArray(fig.lenses) && fig.lenses.length > 0) {
+            figure.dataset.lenses = fig.lenses.join(" ");
+          }
+
+          const img = document.createElement("img");
+          img.src = fig.src;
+          img.alt = fig.alt || fig.caption || projectTitle || "Project figure";
+          img.loading = "lazy";
+          img.addEventListener("click", () =>
+            openLightbox({
+              title: fig.title || projectTitle,
+              src: fig.src,
+              alt: img.alt,
+              caption: fig.caption || ""
+            })
+          );
+          figure.appendChild(img);
+
+          if (fig.caption) {
+            const cap = document.createElement("figcaption");
+            cap.textContent = fig.caption;
+            figure.appendChild(cap);
+          }
+
+          figGrid.appendChild(figure);
+        });
+        body.appendChild(figGrid);
+      }
+
+      det.appendChild(body);
+      entry.appendChild(det);
+    });
+  }
+
+  function wireDeclarativeLightboxes() {
+    const imgs = document.querySelectorAll(".note-fig img[data-lightbox]");
+    imgs.forEach((img) => {
+      img.addEventListener("click", () => {
+        const fig = img.closest("figure");
+        const capEl = fig ? fig.querySelector("figcaption") : null;
+        const entry = img.closest(".entry");
+        const heading = entry ? entry.querySelector("h3") : null;
+        openLightbox({
+          title: img.dataset.title || (heading ? heading.textContent : ""),
+          src: img.src,
+          alt: img.alt,
+          caption: capEl ? capEl.textContent : ""
+        });
+      });
+    });
   }
 
   function renderSamples() {
@@ -137,14 +284,11 @@
           det.appendChild(sum);
           const body = document.createElement("div");
           body.className = "sample-media";
-          det.addEventListener(
-            "toggle",
-            () => {
-              if (det.open && body.childElementCount === 0) {
-                body.appendChild(createIframe(sample.embedUrl, sample.title, sample.embedHeight));
-              }
+          det.addEventListener("toggle", () => {
+            if (det.open && body.childElementCount === 0) {
+              body.appendChild(createIframe(sample.embedUrl, sample.title, sample.embedHeight));
             }
-          );
+          });
           det.appendChild(body);
           item.appendChild(det);
         } else {
@@ -245,7 +389,7 @@
       if (!summary) return;
       let cue = summary.querySelector(".note-match-cue");
       const innerMatches = activeLens
-        ? det.querySelectorAll(".hl.is-highlighted").length
+        ? det.querySelectorAll(".hl.is-highlighted, .note-fig.has-match").length
         : 0;
 
       if (innerMatches > 0) {
@@ -264,7 +408,7 @@
   }
 
   function applyLens(lens) {
-    const nextLens = lens && VALID_LENSES.has(lens) ? lens : null;
+    const nextLens = resolveLens(lens);
     activeLens = nextLens;
 
     if (nextLens) {
@@ -287,6 +431,12 @@
       const matched = Boolean(nextLens && tokens.includes(nextLens));
       span.classList.toggle("is-highlighted", matched);
       if (matched) highlightCount += 1;
+    });
+
+    const noteFigs = document.querySelectorAll(".note-fig[data-lenses]");
+    noteFigs.forEach((fig) => {
+      const tokens = (fig.dataset.lenses || "").split(/\s+/);
+      fig.classList.toggle("has-match", Boolean(nextLens && tokens.includes(nextLens)));
     });
 
     const bullets = document.querySelectorAll(".entry li");
@@ -312,7 +462,8 @@
     const entries = document.querySelectorAll(".entry");
     let matchedBlocks = 0;
     entries.forEach((entry) => {
-      const hasInner = entry.querySelector(".hl.is-highlighted") !== null;
+      const hasInner =
+        entry.querySelector(".hl.is-highlighted, .note-fig.has-match") !== null;
       entry.classList.toggle("entry-has-match", hasInner);
       if (hasInner) matchedBlocks += 1;
     });
@@ -365,6 +516,8 @@
     syncLabel();
   }
 
+  renderProjectDetails();
+  wireDeclarativeLightboxes();
   renderSamples();
 
   lensChips.forEach((chip) => {
@@ -391,7 +544,8 @@
   setupNotesToggleAll();
 
   const initialFocus = new URLSearchParams(window.location.search).get("focus");
-  if (initialFocus && VALID_LENSES.has(initialFocus)) {
-    applyLens(initialFocus);
+  const resolvedInitial = resolveLens(initialFocus);
+  if (resolvedInitial) {
+    applyLens(resolvedInitial);
   }
 })();
