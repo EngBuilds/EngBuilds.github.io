@@ -17,7 +17,7 @@ window.PROJECT_DETAILS = {
       },
       {
         label: "Interop & BIM MCP",
-        text: "Extended Rhino/Grasshopper <-> SAP2000/ETABS <-> Revit interoperability plugins (~15 min saved per iteration per user) and independently built an MCP server enabling natural-language quantity takeoffs, filtered model views, and member queries.",
+        text: "Extended Rhino/Grasshopper <-> SAP2000/ETABS <-> Revit interoperability plugins (~15 min saved per iteration per user) and independently built a C# MCP server connecting Revit models to AI agents (Claude, Copilot, Codex) for natural-language quantity takeoffs, filtered views, and member queries with the engineer in the loop.",
         lenses: ["interop", "ai"]
       }
     ]
@@ -41,13 +41,13 @@ window.PROJECT_DETAILS = {
     summary: "190-stage erection & coordination notes",
     notes: [
       {
-        label: "Staged erection mechanics",
-        text: "Built and ran staged erection models tracking P-Delta behavior, tension-only cable-net states, locked-in forces, and camber across supporting columns, compression ring, ETFE, secondary steel, and scoreboard framing.",
+        label: "SEOR constructability checks",
+        text: "Performed SEOR-scope 190-stage roof erection constructability analyses tracking P-Delta behavior, locked-in forces, and camber across the primary steel roof structure.",
         lenses: ["erection", "fea"]
       },
       {
         label: "Cross-team interface",
-        text: "Performed roof truss buckling checks and overall model QC; communicated stage-by-stage deflections and stresses through internal PMs to connection teams, detailers, videoboard vendors, and erection consultants.",
+        text: "Performed roof truss buckling checks, overall model QC, and quantity takeoffs; communicated stage-by-stage deflections and stresses through internal PMs to connection designers, detailers, and the erection engineering consultant.",
         lenses: ["erection", "steel"]
       }
     ]
@@ -57,12 +57,12 @@ window.PROJECT_DETAILS = {
     notes: [
       {
         label: "Broncos HSS chord fix",
-        text: "With videoboard capacity doubling without deconstruction, standard AISC 360 Ch. J & K checks governed and failed on HSS chord-face plastification; resolved inward wall flexure via concrete-filled HSS chords and scripted Python/Excel AWS D1.1 effective weld sizing.",
+        text: "With videoboard capacity doubling without deconstruction, evaluated multiple AISC 360 Ch. J & K limit states, resolved governing HSS chord-face plastification via concrete-filled HSS chords, and scripted Python/Excel AWS D1.1 effective weld sizing.",
         lenses: ["steel", "field", "ai"]
       },
       {
-        label: "Oregon IPF peer review",
-        text: "Completed internal peer review of the office building portion of the IPF (gravity, lateral, ASCE 7 Ch. 13 rooftop equipment seismic checks), adding targeted braced bays and expansion joints to cut drift and material tonnage.",
+        label: "Oregon IPF & HDC peer review",
+        text: "Completed internal peer review of the 40,000 sq ft Hatfield-Dowlin Complex (HDC) connector (gravity, lateral, ASCE 7 Ch. 13 rooftop equipment seismic checks) and IEBC checks for the adjacent existing building, adding targeted braced bays and expansion joints to cut drift and material tonnage.",
         lenses: ["fea", "steel"]
       }
     ]
@@ -77,7 +77,7 @@ window.PROJECT_DETAILS = {
       },
       {
         label: "Stamp-ready deliverables",
-        text: "Reused across 10+ recurring live-event shows, producing a directional load-shift map, annotated rigging plan, and load key plan in ~2 hours to align owner, riggers, and production crews.",
+        text: "Reused across 10+ recurring live-event shows, producing a directional load-shift map, annotated rigging plan, and load key plan in ~4 hours to align owner, riggers, and production crews.",
         lenses: ["erection", "field"]
       }
     ]
@@ -105,6 +105,11 @@ window.PROJECT_DETAILS = {
   "ssoe-industrial": {
     summary: "NCEES verified projects & field CA",
     notes: [
+      {
+        label: "Tesla Gigafactory Texas (>10M sq ft)",
+        text: "Fast-track industrial manufacturing plant: engineered industrial floor slab control-joint layouts and heavy structural steel office buildouts surrounding the plant.",
+        lenses: ["steel", "field"]
+      },
       {
         label: "Georgia Judicial Center ($118M, 224k GSF)",
         text: "6-story complex: designed retaining walls, detailed 2 floors of concrete beams, analyzed PT beam girder forces, coordinated precast facade embeds with delegated designers, resolved GSFIC Design Review Group permitting comments, and reviewed PT, rebar, and steel shop drawings.",
