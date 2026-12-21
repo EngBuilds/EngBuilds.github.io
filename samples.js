@@ -17,7 +17,7 @@ window.PROJECT_DETAILS = {
       },
       {
         label: "Interop & BIM MCP",
-        text: "Extended Rhino/Grasshopper <-> SAP2000/ETABS <-> Revit interoperability plugins (~15 min saved per iteration per user) and independently built a C# MCP server connecting Revit models to AI agents (Claude, Copilot, Codex) for natural-language quantity takeoffs, filtered views, and member queries with the engineer in the loop.",
+        text: "Extended Rhino/Grasshopper <-> SAP2000/ETABS <-> Revit interoperability plugins (~15 min saved per iteration per user) and independently built a C# MCP server exposing the firm's internal multi-model BIM data representation (Revit, structural analysis, and design models) to AI agents (Claude, Copilot, Codex), paired with TypeScript/React MCP Apps for interactive model visualizations, quantity views, PDF rendering, and file viewers with the engineer in the loop.",
         lenses: ["interop", "ai"]
       }
     ]
