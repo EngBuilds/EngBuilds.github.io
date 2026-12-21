@@ -17,7 +17,7 @@ window.PROJECT_DETAILS = {
       },
       {
         label: "Interop & BIM MCP",
-        text: "Extended Rhino/Grasshopper <-> SAP2000/ETABS <-> Revit interoperability plugins (~15 min saved per iteration per user) and independently built a C# MCP server exposing the firm's internal multi-model BIM data representation (Revit, structural analysis, and design models) to AI agents (Claude, Copilot, Codex), paired with TypeScript/React MCP Apps for interactive model visualizations, quantity views, PDF rendering, and file viewers with the engineer in the loop.",
+        text: "Extended Rhino/Grasshopper <-> SAP2000/ETABS <-> Revit interoperability plugins (~15 min saved per iteration per user) and independently built a C# MCP server exposing the firm's internal multi-model BIM data representation (Revit, structural analysis, and design models) to AI agents (Claude, Copilot, Codex), paired with TypeScript/React MCP Apps rendering interactive quantity charts and inline Markdown, JSON, and PDF viewers inside the agent UI with the engineer in the loop.",
         lenses: ["interop", "ai"]
       }
     ]
@@ -57,12 +57,12 @@ window.PROJECT_DETAILS = {
     notes: [
       {
         label: "Broncos HSS chord fix",
-        text: "With videoboard capacity doubling without deconstruction, evaluated multiple AISC 360 Ch. J & K limit states, resolved governing HSS chord-face plastification via concrete-filled HSS chords, and scripted Python/Excel AWS D1.1 effective weld sizing.",
+        text: "With videoboard size doubling without deconstruction, evaluated multiple AISC 360 Ch. J & K limit states, resolved governing HSS chord-face plastification via concrete-filled HSS chords, and scripted Python/Excel AWS D1.1 effective weld sizing.",
         lenses: ["steel", "field", "ai"]
       },
       {
         label: "Oregon IPF & HDC peer review",
-        text: "Completed internal peer review of the 40,000 sq ft Hatfield-Dowlin Complex (HDC) connector (gravity, lateral, ASCE 7 Ch. 13 rooftop equipment seismic checks) and IEBC checks for the adjacent existing building, adding targeted braced bays and expansion joints to cut drift and material tonnage.",
+        text: "Completed internal peer review of the 40,000 sq ft Hatfield-Dowlin Complex (HDC) connector (gravity, lateral, ASCE 7 Ch. 13 rooftop equipment seismic checks) and produced the IEBC evaluation calculation package for the adjacent existing building, adding targeted braced bays and expansion joints to cut drift and material tonnage.",
         lenses: ["fea", "steel"]
       }
     ]
@@ -106,8 +106,8 @@ window.PROJECT_DETAILS = {
     summary: "NCEES verified projects & field CA",
     notes: [
       {
-        label: "Tesla Gigafactory Texas (>10M sq ft)",
-        text: "Fast-track industrial manufacturing plant: engineered industrial floor slab control-joint layouts and heavy structural steel office buildouts surrounding the plant.",
+        label: "Tesla Gigafactory Texas (Austin, TX — >10M sq ft)",
+        text: "Fast-track multi-story manufacturing plant & corporate HQ: engineered industrial floor slab control-joint layouts and heavy structural steel office buildouts integrated around the plant.",
         lenses: ["steel", "field"]
       },
       {
