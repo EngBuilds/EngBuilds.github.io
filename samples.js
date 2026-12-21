@@ -12,7 +12,7 @@ window.PROJECT_DETAILS = {
     notes: [
       {
         label: "Design-criteria architecture",
-        text: "Built UI, backend, validation checkers, pre/post calculation modules, REST integrations (ASCE Hazard Tool and Google Places APIs), and expanded JSON project schemas used firmwide across 200+ engineers.",
+        text: "Built UI, backend, validation checkers, pre/post calculation modules, REST integrations (ASCE Hazard Tool and Google Places APIs), and expanded JSON project schemas adopted internally by 200+ engineers.",
         lenses: ["ai"]
       },
       {
@@ -25,6 +25,16 @@ window.PROJECT_DETAILS = {
   "wpm-uc-churchill": {
     summary: "Engineering notes & multi-state NCEES scope",
     notes: [
+      {
+        label: "Decoupled concurrent construction (UC IPF)",
+        text: "209-ft clear-span roof trusses with no interior columns: decoupled the steel frame to stand independently for concurrent construction prior to tying into the adjacent 96,000 sq ft, 3-story reinforced concrete performance center, conserving tight site space and accelerating the critical-path schedule by 6 months.",
+        lenses: ["steel", "erection"]
+      },
+      {
+        label: "Connection panel zone shear checks (Churchill Downs)",
+        text: "Performed AISC 360 §J10.6 connection panel zone shear checks alongside gravity/lateral steel framing, composite floors, base plates, reinforced steel beam web penetrations, and videoboard supports for the $200M redevelopment.",
+        lenses: ["steel"]
+      },
       {
         label: "Multi-state permit & CD delivery",
         text: "Delivered calculation and construction document packages including permit submissions across TN, OR, NY, and KY; resolved peer-review and AHJ comments, reviewed shop drawings, and answered RFIs during CA.",
